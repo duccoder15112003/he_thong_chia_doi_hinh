@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "skills": {
+    "astryx": {
+      "source": "Firzus/agent-skills",
+      "commit": "b62fa2ac94bdda2191a8d966dcf786c886c9c5fb",
+      "sourceType": "github",
+      "skillPath": "skills/web/astryx/SKILL.md",
+      "computedHash": "096f42bb607d132703a5bb9521f6897aecf85b91a3f6d7e38791f7614e9a2a19"
+    },
+    "clean-code-guard": {
+      "source": "amElnagdy/guard-skills",
+      "commit": "95a54f2e366aafa0c2fd5fb7ee7e9c18e6779bee",
+      "sourceType": "github",
+      "skillPath": "skills/clean-code-guard/SKILL.md",
+      "computedHash": "58f8108455d339ae171e9417bb0fa35c567598392ed91c2e4d4a3cbadbffc181"
+    },
+    "coding-standards": {
+      "source": "affaan-m/ECC",
+      "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "sourceType": "github",
+      "skillPath": "skills/coding-standards/SKILL.md",
+      "computedHash": "7fc24f273f3203023b0e2b3d5c9d1172f5e3301ed4623859bda3399e163c1e4d"
+    },
+    "supabase": {
+      "source": "supabase/agent-skills",
+      "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "sourceType": "github",
+      "skillPath": "skills/supabase/SKILL.md",
+      "computedHash": "2fbff32fd63b7d31585cacf0ed43e5bf8d05dd20d6c0c751d256cb967a00eec1"
+    },
+    "supabase-postgres-best-practices": {
+      "source": "supabase/agent-skills",
+      "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "sourceType": "github",
+      "skillPath": "skills/supabase-postgres-best-practices/SKILL.md",
+      "computedHash": "3eb972c2d7c818e544e35cc33ea8d7147d4d78ae08142ef40037b0fbac7a2505"
+    },
+    "typescript-best-practices": {
+      "source": "cursor/plugins",
+      "commit": "b1fbf4b60ac6813b4583ccc356850dafcf492665",
+      "sourceType": "github",
+      "skillPath": "harness/pstack/claude-code/skills/typescript-best-practices/SKILL.md",
+      "computedHash": "fb35e49d1b6a48fa42d81fff0e4e9834b8f98e0ebcf188203680f1f4265df690"
+    },
+    "vite-patterns": {
+      "source": "affaan-m/ECC",
+      "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "sourceType": "github",
+      "skillPath": "skills/vite-patterns/SKILL.md",
+      "computedHash": "b0b6fbb9657445c7f0708cb8d185aa735f574a18877aa790bc530942208c8462"
+    }
+  }
+}
